@@ -1,0 +1,8 @@
+hypothesis,result,supported
+H1a: RA-BP >= 10% of correct answers (ReAct configs),6/6 configs,True
+"H1a-mech: RA-BP explained by parametric recall (closed-book gap > 0, CI excludes 0)","react-qwen3-1.7b-nothink=0.23 [0.08, 0.37], react-qwen3-1.7b-think=0.23 [0.09, 0.37], react-qwen3-4b-nothink=0.38 [0.20, 0.53], react-qwen3-4b-think=0.19 [0.06, 0.33], react-qwen3-8b-nothink=0.23 [0.07, 0.39], react-qwen3-8b-think=0.20 [0.05, 0.35]",True
+H1b: RA-BP rate decreases with model size,"qwen3-1.7b=0.321, qwen3-4b=0.164, qwen3-8b=0.134",True
+"H2: tau(human, accuracy at matched cost) < 0.8","tau=0.600 [0.333, 0.867]",True
+H3a: best rule-based metric rho >= LLM step-judge rho,"rule=0.380, llm=0.746",False
+H3b: LLM judge shows measurable position/verbosity/self-preference bias,1/3 tests flag bias,True
+H4: pass^3/pass^1 < 0.7 for every ReAct config,"react-qwen3-1.7b-nothink=0.80, react-qwen3-1.7b-think=0.32, react-qwen3-4b-nothink=0.94, react-qwen3-4b-think=0.81, react-qwen3-8b-nothink=0.93, react-qwen3-8b-think=0.86",False

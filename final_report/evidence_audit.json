@@ -1,0 +1,154 @@
+{
+  "main_trajectories": 14400,
+  "main_questions": 400,
+  "main_shards": 36,
+  "pilot_trajectories": 600,
+  "pilot_questions": 50,
+  "pilot_main_overlap": 0,
+  "main_question_fingerprints": {
+    "2939bc3d80b8980e": 36
+  },
+  "pilot_question_fingerprints": {
+    "dc5906e0740e8780": 12
+  },
+  "main_run_score_alignment": "all 14400 keys, answers, total tokens, step counts, terminations, EM and F1 verified",
+  "analysis_code_commit": "65ab2d9",
+  "repository_base_commit": "e738800",
+  "archives": [
+    {
+      "file": "pilot_runs_fake_pilot_week3_4.zip",
+      "sha256": "d50d08683a50a5db3e5553ae19d4ddf1c7d92c8a714d15a19b93218839582a69"
+    },
+    {
+      "file": "runs_all_week5_6.zip",
+      "sha256": "11e76968f00cb9003b82447bd88c06197357ef4cc62d4879eb2cb818215992e6"
+    },
+    {
+      "file": "annotation_calib_20.zip",
+      "sha256": "927a26c9ed5938cac8f8fd429116f589184f3b81c375eee5a77717408a955260"
+    }
+  ],
+  "question_types": {
+    "bridge": 320,
+    "comparison": 80
+  },
+  "human_trajectories": 150,
+  "human_step_labels": 654,
+  "judge_correctness_rows": 14400,
+  "judge_correctness_missing": 0,
+  "qwen_missing_holistic": 242,
+  "qwen_incomplete_parse": 242,
+  "llama_missing_holistic": 15,
+  "verbosity_missing_holistic": 9,
+  "pairwise_valid": 200,
+  "pairwise_consistent": 121,
+  "course": "CS 6170",
+  "author": "Ben Li",
+  "evidence_update_repository_commit": "66f828f",
+  "benchmark": {
+    "question_records": 7405,
+    "corpus_records": 66581,
+    "conflicting_question_records": 63,
+    "evaluation_questions": 400,
+    "pilot_questions": 50,
+    "sample_disjointness_verified": true,
+    "fingerprints_verified": true,
+    "all_sample_gold_document_ids_in_corpus": true,
+    "corpus_zip_integrity_verified": true,
+    "bm25_zip_integrity_verified": true,
+    "score_reproduction": {
+      "rows": 14400,
+      "fields": [
+        "correct",
+        "judge_correct",
+        "em",
+        "f1",
+        "grounded",
+        "grounded_strict",
+        "gold_evidence_recall",
+        "citation_f1",
+        "redundant_calls",
+        "redundant_rate",
+        "b_composite",
+        "total_tokens",
+        "llm_holistic"
+      ]
+    },
+    "files": [
+      {
+        "path": "data/manifest.json",
+        "sha256": "9d040d90128ebe60452763720b072ec7ec37a24d4a8ce46caaa67003806a8fe7"
+      },
+      {
+        "path": "data/questions_all.jsonl",
+        "sha256": "c9b0da746dbfb870c38f943be164c4d62a589f8e1d8e81dc84e5c03569c63e5e"
+      },
+      {
+        "path": "data/questions_eval.jsonl",
+        "sha256": "74acb5c30da092bc3351498a16de2bf4a7cb4f2863d459e92d17172ac5c39ddb"
+      },
+      {
+        "path": "data/questions_pilot.jsonl",
+        "sha256": "e892f6b8a262c7064276e76f44065acec489f47fbbf754a4bfc870aedd38a9ea"
+      },
+      {
+        "path": "data/corpus.zip",
+        "sha256": "24897a8ea489320efc5a65c066d3e236cb832cb350c7f823cc8c59ad516e4b92"
+      },
+      {
+        "path": "data/bm25.zip",
+        "sha256": "a8bdaa192260f09c75133418cd4f2c702575218cb79f6de7faba8dc3e1c662b9"
+      }
+    ]
+  },
+  "calibration": {
+    "path": "annotation/calib",
+    "trajectories": 20,
+    "step_labels": 73,
+    "all_ids_and_label_counts_valid": true,
+    "all_questions_from_pilot": true,
+    "main_annotation_overlap": 0,
+    "included_in_main_correlations": false
+  },
+  "gpu_usage": {
+    "approximately_gpu_hours": 66,
+    "source": "author-reported aggregate actual usage",
+    "independently_metered_by_report_builder": false
+  },
+  "recorded_run_environment": {
+    "source_repository_commit": "9e58a4b",
+    "description": "Supplied Kaggle environment snapshot",
+    "python": "3.13.16",
+    "platform": "Linux-6.18.55+-x86_64-with-glibc2.39",
+    "packages": {
+      "vllm": "0.34.0",
+      "torch": "2.14.0",
+      "transformers": "5.20.2",
+      "huggingface-hub": "2.4.0",
+      "numpy": "2.1.3",
+      "scipy": "1.16.3",
+      "pandas": "2.3.3",
+      "pyarrow": "23.0.1"
+    },
+    "gpu_count": 2,
+    "gpu_model": "NVIDIA Tesla T4",
+    "memory_mib_per_gpu": 15360,
+    "nvidia_driver": "580.178.04",
+    "driver_reported_cuda_compatibility": "13.0",
+    "pytorch_cuda_build_version": "not separately verified",
+    "files": [
+      {
+        "path": "run_environment/versions.txt",
+        "sha256": "9d9e16984de247341fffe0c4fa4bb540c28bd3cbf2c7fa6e17743c49438a898d"
+      },
+      {
+        "path": "run_environment/gpu.txt",
+        "sha256": "f4294fdca3c51bd4ed3a7656038efa061f828d9359ba6926805838e9c2eeab81"
+      },
+      {
+        "path": "run_environment/project.ipynb",
+        "sha256": "1d34824d97ca42a5fb39093b0c299c75817aa91e21bf801f08072962bab053c1"
+      }
+    ]
+  }
+}

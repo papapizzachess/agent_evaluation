@@ -1,0 +1,3 @@
+hypothesis,result,supported
+H1a: RA-BP >= 10% of correct answers (ReAct configs),2/2 configs,True
+H4: pass^3/pass^1 < 0.7 for every ReAct config,"react-qwen3-4b-nothink=0.92, react-qwen3-4b-think=0.75",False

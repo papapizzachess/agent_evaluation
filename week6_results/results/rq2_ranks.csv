@@ -1,0 +1,3 @@
+config_id,A_accuracy,B_composite,A_at_matched_cost
+react-qwen3-4b-nothink,2.0,1.0,1.0
+react-qwen3-4b-think,1.0,2.0,2.0

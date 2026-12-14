@@ -1,0 +1,7 @@
+ranking_a,ranking_b,kendall_tau,ci_lo,ci_hi,n_configs
+A_accuracy,B_composite,,,,2
+A_accuracy,C_human,,,,0
+A_accuracy,A_at_matched_cost,,,,2
+B_composite,C_human,,,,0
+B_composite,A_at_matched_cost,,,,2
+C_human,A_at_matched_cost,,,,0

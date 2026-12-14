@@ -1,0 +1,7 @@
+ranking_a,ranking_b,kendall_tau,ci_lo,ci_hi,n_configs
+A_accuracy,B_composite,0.6,0.4666666666666666,0.6,6
+A_accuracy,C_human,0.9999999999999999,0.6,0.9999999999999999,6
+A_accuracy,A_at_matched_cost,0.6,0.41403933560541256,0.6,6
+B_composite,C_human,0.6,0.3333333333333333,0.8666666666666666,6
+B_composite,A_at_matched_cost,0.9999999999999999,0.8666666666666666,0.9999999999999999,6
+C_human,A_at_matched_cost,0.6,0.3333333333333333,0.8666666666666666,6

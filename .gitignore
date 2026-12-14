@@ -1,0 +1,13 @@
+proposal/*.aux
+proposal/*.log
+proposal/*.out
+
+__pycache__/
+*.pyc
+*.egg-info/
+.pytest_cache/
+.ruff_cache/
+
+# Annotation batches are committed only after all labelling is finished
+# (keeps key.csv out of sight while annotating). RUBRIC.md is tracked.
+annotation/*/
